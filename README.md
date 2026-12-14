@@ -1,14 +1,14 @@
-# Workload Allocation Tool
-An Excel VBA-based automation tool designed to distribute task workloads among team members based on defined targets, categories, and ownership rules. 
+# Workload Allocation Template
+An Excel VBA-based automation template designed to distribute task workloads among team members based on defined targets, categories, and ownership rules. 
 
 ## Features
 * **Automated Workbook Setup**: Automatically creates and formats three essential sheets ('START', 'Workload', and 'Team') if they do not exist.
 * **Automated Workbook Save**: Prompts users to select a directory to save the workbook as a Macro-Enabled Binary Workbook ('.xlsb').
 * **Allocation Logic**:
   * Based on FIFO (First-In, First-Out) sorting by Date.
-  * Allocates tasks based on primary ('1') and secondary ('2') ownership classification.
+  * Allocates lines based on primary ('1') and secondary ('2') ownership classification.
   * Option to group by 'ForeignID' (ensuring all lines related to each 'ForeignID' are assigned to the same owner).
-  * Option to accumulate allocation or reduce targets by tasks already assigned.
+  * Option to accumulate allocation or reduce targets by lines already assigned.
   * If a team member was unable to receive their full target, the macro adds dummy ‘unallocated’ rows to the workload dataset to reflect the incomplete target.
 * **Interactive Interface**: Generates an execution button and uses data validation lists referencing dynamic headers.
 * **Auto-Generated Summary**: Creates a dynamic Pivot Table summary displaying task allocations by Category, Owner, and Date on a dedicated 'Summary' sheet.
